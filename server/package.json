@@ -1,0 +1,28 @@
+{
+  "name": "practice-english-isa-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "seed": "tsx src/db/seed.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "form-data": "^4.0.5",
+    "multer": "^2.1.1",
+    "sql.js": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.2",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^22.15.3",
+    "@types/sql.js": "^1.4.11",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
